@@ -28,7 +28,7 @@ It's as simple as that. You now have an executable file. To use shark you need a
 # Tests
 
 
-Some tests are available in the test folder of SHARK. They are easy to perform and use the DUNE library (that must already be installed) to generate the plot. To make for example the collapse test go to the corresponding folder:
+Some tests are available in the test folder of SHARK. They are easy to perform and use the [DUNE](https://bitbucket.org/ulebreui/dune/src/master/) library (that must already be installed) to generate the plot. To make for example the collapse test go to the corresponding folder:
 ```
 cd shark/test/collapse
 ```
