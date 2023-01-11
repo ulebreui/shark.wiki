@@ -38,3 +38,7 @@ python run_test.py
 ```
 
 You can now look at the results of the test (e.g. density.png)
+
+# Citations & Licence
+
+You are free to edit and share the code as you want but if you use it please cite the reference paper Lebreuilly et al., 2023
