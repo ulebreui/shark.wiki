@@ -24,3 +24,17 @@ It's as simple as that. You now have an executable file. To use shark you need a
 ```
 ./shark collapse.nml
 ```
+
+# Tests
+
+
+Some tests are available in the test folder of SHARK. They are easy to perform and use the DUNE library (that must already be installed) to generate the plot. To make for example the collapse test go to the corresponding folder:
+```
+cd shark/test/collapse
+```
+And execute the python script (make sure that the exectute flag is set to true in the script):
+```
+python run_test.py
+```
+
+You can now look at the results of the test (e.g. density.png)
