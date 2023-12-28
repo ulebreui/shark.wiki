@@ -7,7 +7,7 @@ Welcome to the SHARK code wiki.
 To use shark you first need to install the code with the command:
 
 ```
-$ git clone https://ulebreui@bitbucket.org/ulebreui/shark.git
+$ git clone https://username@bitbucket.org/ulebreui/shark.git
 ```
 
 Go to the compilation folder:
